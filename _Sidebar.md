@@ -1,5 +1,5 @@
 
-[Ancient Blood](https://github.com/peregrine-collegia/ancientblood)
+[Ancient Blood](https://github.com/peregrine-collegia/ancientblood/wiki)
 
 [Timeline](https://github.com/peregrine-collegia/ancientblood/wiki/Timeline) 454 AUC (300 BC)
 
